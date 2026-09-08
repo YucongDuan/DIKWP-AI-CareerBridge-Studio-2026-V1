@@ -1,6 +1,8 @@
 # DIKWP AI CareerBridge Studio 2026 V1
 
-**Offline, evidence-led career guidance for university students navigating AI-related change.**
+Created by Yucong Duan (段玉聪).
+
+Offline, evidence-led career guidance for university students navigating AI-related change.
 
 [Chinese reference](README.zh-CN.md) · [Download the release package](dikwp_ai_careerbridge_2026_v1_system_package.zip) · [Research hub](https://github.com/YucongDuan/YucongDuan)
 
