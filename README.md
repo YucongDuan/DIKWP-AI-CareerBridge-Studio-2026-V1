@@ -1,30 +1,37 @@
 # DIKWP AI CareerBridge Studio 2026 V1
 
-AI影响下大学生就业辅助系统。独立离线、证据优先、学生主体、人工复核。
+**Offline, evidence-led career guidance for university students navigating AI-related change.**
 
-## Quick Start
+[Chinese reference](README.zh-CN.md) · [Download the release package](dikwp_ai_careerbridge_2026_v1_system_package.zip) · [Research hub](https://github.com/YucongDuan/YucongDuan)
 
-Open `index.html` in a modern browser. No server, account, model API, database, or network is required.
+CareerBridge organizes a student's goals, skills, evidence and development options into a reviewable career-planning workflow. The prototype emphasizes student agency and human review.
 
-Optional CLI:
+## Extract the package first
+
+Download and extract `dikwp_ai_careerbridge_2026_v1_system_package.zip`. Locate the extracted directory containing `index.html` and `tools/`.
+
+Open that `index.html` locally in a modern browser. No server, account, model API, database or network is required. The optional command-line workflow, run from the extracted package directory, is:
 
 ```bash
 python tools/run_careerbridge.py examples/sample_student.json --out outputs
 ```
 
-## Core workflow
+## Research workflow
 
-Student profile → Career Purpose Contract → AI-era role taxonomy → Skill and evidence ledger → Role fit and gap analysis → Portfolio project sprint → Resume/interview workbench → 30/60/90-day action plan → Policy/resources → Rights and fraud guard → Counselor ticket → Career Passport.
+| Stage | Reviewable artifact |
+|---|---|
+| Understand the student | Profile and Career Purpose Contract |
+| Explore possible roles | AI-era role taxonomy, skill and evidence ledger, fit and gap analysis |
+| Build supporting evidence | Portfolio project sprint and resume/interview workbench |
+| Plan the next steps | 30/60/90-day action plan, policy and resource references |
+| Review rights and risks | Fraud checks, counselor ticket and Career Passport |
 
-## Prohibited uses
+## Use boundaries
 
-- automated job decision, ranking, or exclusion
-- fake internship/project/employment records
-- replacing official graduate destination registration
-- covert student profiling
-- employment discrimination or automated interviewing decisions
-- storing official platform passwords, ID cards, phone numbers, or sensitive personal data
+The prototype must not be used for automated hiring decisions, student ranking or exclusion, fabricated experience, covert profiling, discriminatory employment decisions or replacement of official graduate-destination registration. Do not place official platform passwords, identity documents, telephone numbers or sensitive personal information in public examples or reports.
 
-## Design lineage
+The workflow extends the DIKWP evidence-ledger, action-ticket, human-review and static-boundary-audit pattern to career guidance. It does not guarantee employment outcomes.
 
-The package extends the DIKWP Evidence Ledger / Action Ticket / Human Review / Static Boundary Audit pattern into the AI-impacted employment guidance scenario.
+## Language and verification
+
+This is the English project introduction. The original package's interface and example languages are retained. No new runtime tests were executed for this documentation update. See [LICENSE](LICENSE) for reuse terms.
